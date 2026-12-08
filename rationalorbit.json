@@ -1,0 +1,12 @@
+{
+  "owner": {
+    "username": "Rationalorbit",
+    "email": "rationalorbit@proton.me"
+  },
+  "records": {
+    "NS": [
+      "violet.ns.cloudflare.com",
+      "bill.ns.cloudflare.com"
+    ]
+  }
+}
